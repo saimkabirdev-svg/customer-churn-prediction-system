@@ -113,15 +113,13 @@ Planned improvements include:
 - Hyperparameter tuning using GridSearchCV.
 - Saving and reusing the complete trained model and preprocessing pipeline.
 
-## Repository Structure
-
-```text
-Customer-Churn-Prediction/
+customer-churn-prediction-system/
 │
-├── customer_churn_notebook.ipynb
-├── README.txt
+├── README.md
+├── app.py
 ├── customer_churn_data.csv
-```
+├── customer_churn_notebook.ipynb
+└── scaler.pkl
 
 The dataset file should only be included if its license permits redistribution.
 
